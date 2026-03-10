@@ -1,14 +1,14 @@
 {
   "versions": [
     {
-      "version": "1.1.4010",
+      "version": "1.1.5749",
       "queries": {
         "exists": "SELECT 1 FROM apps WHERE bundle_identifier = 'com.anthropic.claudefordesktop';"
       },
-      "installer_url": "https://downloads.claude.ai/releases/darwin/universal/1.1.4010/Claude-da63f369d7533437f1b59f14173962eb5b54c714.zip",
+      "installer_url": "https://downloads.claude.ai/releases/darwin/universal/1.1.5749/Claude-ecf3d94e6eb8c8af9caed33a16c58e199abe2aec.zip",
       "install_script_ref": "eef78d20",
       "uninstall_script_ref": "4cfbec7d",
-      "sha256": "4754d2af432c295de8851c63e2b3005d01d1384fb56edd8aa418ea208a4b068b",
+      "sha256": "7b55c0dd05ee60789ef91c3f0f51608f104dcc27e27c6353872b9b080c855281",
       "default_categories": [
         "Developer tools"
       ]
