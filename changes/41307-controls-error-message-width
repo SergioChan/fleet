@@ -1,0 +1,1 @@
+- Improved `fleetctl gitops` controls validation error messages to reference only the config filename (for example `default.yml`) instead of full absolute paths, making failures easier to read in terminal output.
