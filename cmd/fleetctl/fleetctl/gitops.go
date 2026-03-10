@@ -299,13 +299,13 @@ func gitopsCommand() *cli.Command {
 
 				if isGlobalConfig {
 					if noTeamControls.Set() && config.Controls.Set() {
-						return fmt.Errorf("'controls' cannot be set on both global config and on %s", noTeamFilename)
+						return fmt.Errorf("'controls' cannot be set on both global config and on %s", filepath.Base(noTeamFilename))
 					}
 					if !noTeamControls.Defined && !config.Controls.Defined {
 						if appConfig.License.IsPremium() {
 							suggestion := ", no-team.yml or unassigned.yml"
 							if noTeamFilename != "" {
-								suggestion = fmt.Sprintf(" or %s", noTeamFilename)
+								suggestion = fmt.Sprintf(" or %s", filepath.Base(noTeamFilename))
 							}
 							return fmt.Errorf("'controls' must be set on global config%s", suggestion)
 						}
